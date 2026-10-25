@@ -1,0 +1,205 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Tomás Rueda} \\ \vspace{1pt}
+    \small \href{https://www.linkedin.com/in/tomas-rueda-9bbb68223/}{\underline{linkedin.com/in/tomas-rueda-9bbb68223}} $|$
+    \href{https://turp2703.github.io}{\underline{turp2703.github.io}} \\ \vspace{1pt}
+    \small 291 406-3430 $|$ \href{mailto:ruedatomas9957@gmail.com}{\underline{ruedatomas9957@gmail.com}} $|$
+    Bahía Blanca, Buenos Aires, Argentina
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Universidad Nacional del Sur}{Bahía Blanca, Buenos Aires}
+      {Information Systems Engineering (70\% completed, average grade 8.88/10)}{2023 -- Present}
+    \resumeSubheading
+      {Escuela Secundaria Técnica N°2}{Bahía Blanca, Buenos Aires}
+      {Technical Diploma in Computer Science}{2016 -- 2022}
+    \resumeSubheading
+      {Argentina Programa \#YoProgramo}{2022 -- 2023}
+      {FullStack Developer JR Certification}{May 2023}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Teaching Assistant (Ayudante de Docencia B)}{Feb. 2025 -- Present}
+      {Universidad Nacional del Sur}{Bahía Blanca, Buenos Aires}
+      \resumeItemListStart
+        \resumeItem{Teaching assistant for 'Theory of Computability' and 'Formal Languages and Automata' (70--110 students)}
+        \resumeItem{Helped students solve problems and understand the theory of computation}
+        \resumeItem{Contributed to the development and grading of exams}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Technical Support Service}{Aug. 2022 -- Nov. 2022}
+      {Hospital Interzonal Dr. José Penna}{Bahía Blanca, Buenos Aires}
+      \resumeItemListStart
+        \resumeItem{Prepared workstations by configuring hardware and software}
+        \resumeItem{Installed, maintained and repaired computer networks}
+        \resumeItem{Diagnosed and resolved technical problems on devices and computer systems}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{AlquilAutos (Car Rental Platform)} $|$ \emph{Next.js, TypeScript, Prisma, PostgreSQL, Clerk, Vercel}}{2026}
+          \resumeItemListStart
+            \resumeItem{Ecosystem of 5 independent apps (similar to microservices) plus an analytics dashboard, built in a team of 5}
+            \resumeItem{Developed the Feedback app with AI integration: review moderation, summaries, CRUD and REST API}
+            \resumeItem{Contributed to the analytics dashboard: charts, Excel and PDF export, and role-based access}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{M2 Blocks} $|$ \emph{Prolog, TypeScript, React}}{2025}
+          \resumeItemListStart
+            \resumeItem{Game engine in Prolog (BFS-based combinations and cascading falls), exposed to the UI through Pengines}
+            \resumeItem{React UI with combo animations and boosters; team of 2, graded 100/100}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Game Jams} $|$ \emph{C++, Raylib, CMake, Emscripten (WASM)}}{2024 -- 2026}
+          \resumeItemListStart
+            \resumeItem{\textbf{NOT-OBSOLETE} (GMTK Game Jam 2026): puzzle and escape game, solo-developed in 5 days; 11 puzzle types, procedural levels and enemy AI}
+            \resumeItem{\textbf{Metallic} (Pirate Software Game Jam 15, 2024): platformer based on metal transmutation}
+            \resumeItem{\textbf{Cosmic Pursuit} (Raylib Slo Jam, 2024): Asteroids-style space shooter}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Personal Web Portfolio (\#YoProgramo)} $|$ \emph{Angular, Spring Boot, MySQL, Firebase}}{2023}
+          \resumeItemListStart
+            \resumeItem{Final project of Argentina Programa: SPA with JWT authentication and full CRUD for 4 entities}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Real Estate Management System} $|$ \emph{C\#, Windows Forms, MySQL}}{2022}
+          \resumeItemListStart
+            \resumeItem{High school final project: desktop management system with MySQL, plus user and programmer manuals}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming}{: C++, C\#, Java, TypeScript, Prolog} \\
+     \textbf{Frameworks}{: Next.js, React, Angular, Spring Boot, Tailwind CSS, Prisma, .NET (Windows Forms)} \\
+     \textbf{Databases}{: Relational databases (PostgreSQL, MySQL)} \\
+     \textbf{Tools \& Other}{: Git, GitHub, Vercel, Clerk, Firebase, Raylib, Unreal Engine 5, CMake} \\
+     \textbf{Infrastructure}{: Computer networking, hardware maintenance} \\
+     \textbf{Languages}{: Spanish (native), English (UNS Level IV-A exam; B2 equivalent)}
+    }}
+ \end{itemize}
+
+\end{document}

@@ -3907,3 +3907,67 @@ input, select, textarea {
 			}
 
 		}
+
+/* Custom: Experience list */
+
+	.experience {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+		.experience > li {
+			border-bottom: solid 1px rgba(255, 255, 255, 0.15);
+			margin: 0 0 2em 0;
+			padding: 0 0 2em 0;
+		}
+
+			.experience > li:last-child {
+				border-bottom: 0;
+				margin-bottom: 0;
+				padding-bottom: 0;
+			}
+
+		.experience h3 {
+			margin: 0 0 0.25em 0;
+		}
+
+		.experience span {
+			color: rgba(255, 255, 255, 0.55);
+			display: block;
+			font-size: 0.9em;
+			font-style: italic;
+			margin: 0 0 1em 0;
+		}
+
+		.exp-details {
+			list-style: none;
+			margin: 0;
+			padding: 0;
+		}
+
+			.exp-details li {
+				margin: 0 0 0.5em 0;
+				padding: 0 0 0 1.4em;
+				position: relative;
+			}
+
+				.exp-details li:before {
+					background: rgba(255, 255, 255, 0.5);
+					content: '';
+					height: 2px;
+					left: 0;
+					position: absolute;
+					top: 0.75em;
+					width: 0.7em;
+				}
+
+/* Custom: project stack line */
+
+	.spotlights .content .inner .stack {
+		color: rgba(255, 255, 255, 0.65);
+		font-size: 0.85em;
+		font-style: italic;
+		letter-spacing: 0.03em;
+		margin: -0.75em 0 1.25em 0;
+	}

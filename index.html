@@ -4,10 +4,11 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Rueda Portfolio</title>
+		<title>Tomás Rueda — Software Developer Portfolio</title>
 		<meta charset="utf-8" />
+		<meta name="description" content="Portfolio of Tomás Rueda, software developer and Information Systems Engineering student at Universidad Nacional del Sur. Experience, projects, technical skills and contact." />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
@@ -22,6 +23,7 @@
 							<li><a href="#intro">Welcome</a></li>
 							<li><a href="#one">Experience</a></li>
 							<li><a href="#two">Projects</a></li>
+							<li><a href="#skills">Skills</a></li>
 							<li><a href="#three">Education</a></li>
 							<li><a href="#four">Contact</a></li>
 						</ul>
@@ -36,59 +38,51 @@
 					<section id="intro" class="wrapper style1 fullscreen fade-up">
 						<div class="inner">
 							<h1>TOMÁS RUEDA</h1>
-							<p>Software developer and student with previous experience in technical support, currently interested in programming, mathematics and computer networks. Looking for professional growth in game engine, physics or graphics programming</p>
+							<p>Software developer and Information Systems Engineering student at Universidad Nacional del Sur (70% completed, average grade 8.88/10), with previous experience in technical support and currently working as a teaching assistant. Interested in programming, mathematics and computer networks, looking for professional growth in game engine, physics or graphics programming.</p>
 							<ul class="actions">
-								<li><a href="#one" class="button scrolly">Check my projects</a></li>
+								<li><a href="#two" class="button scrolly">Check my projects</a></li>
+								<li><a href="cv/CV_Tomas_Rueda_EN.pdf" target="_blank" class="button">Download CV</a></li>
 							</ul>
 						</div>
 					</section>
-					
+
 					<!-- One -->
 					<section id="one" class="wrapper style1-alt fade-up">
 						<div class="inner">
 							<h2>Experience</h2>
-							<div>
-								<section>
-									<ul class="experience">
-										<li>
-											<h3>Technical Support Service</h3>
-											<span>Hospital Interzonal Dr. José Penna, Aug 2022 - Nov 2022</span>
-											<ul class="exp-details">
-												<li>Configuration of hardware and software workstations.</li>
-												<li>Installation, maintenance and repair of computer networks.</li>
-												<li>Identification and resolution of technical problems in computer devices and systems.</li>
-											</ul>
-										</li>
+							<ul class="experience">
+								<li>
+									<h3>Teaching Assistant (Ayudante de Docencia B)</h3>
+									<span>Universidad Nacional del Sur, Bahía Blanca, Feb 2025 - Current</span>
+									<ul class="exp-details">
+										<li>Teaching assistant for "Theory of Computability" and "Formal Languages and Automata" (70-110 students).</li>
+										<li>Helped students solve problems and understand the theory of computation.</li>
+										<li>Contributed to the development and grading of exams.</li>
 									</ul>
-								</section>
-							</div>
-							<div>
-								<section>
-									<ul class="experience">
-										<li>
-											<h3>Teaching Assistant (Computability Theory)</h3>
-											<span>Universidad Nacional del Sur, Feb 2025 - Current</span>
-											<ul class="exp-details">
-												<li>Assistance to students in problem-solving.</li>
-												<li>Direct support in understanding the theoretical foundations of computer science.</li>
-												<li>Support in the development and grading of exams.</li>
-											</ul>
-										</li>
+								</li>
+								<li>
+									<h3>Technical Support Service</h3>
+									<span>Hospital Interzonal Dr. José Penna, Bahía Blanca, Aug 2022 - Nov 2022</span>
+									<ul class="exp-details">
+										<li>Prepared workstations by configuring hardware and software.</li>
+										<li>Installed, maintained and repaired computer networks.</li>
+										<li>Diagnosed and resolved technical problems on devices and computer systems.</li>
 									</ul>
-								</section>
-							</div>
+								</li>
+							</ul>
 						</div>
 					</section>
-					
+
 					<!-- Two -->
 					<section id="two" class="wrapper style2 spotlights">
 						<section>
-							<a href="https://github.com/IAW-2026/proyecto-c-feedback-alquilautos" target="_blank" class="image"><img src="images/proj8.png" alt="" data-position="center center" /></a>
+							<a href="https://github.com/IAW-2026/proyecto-c-feedback-alquilautos" target="_blank" class="image"><img src="images/proj8.png" alt="Alquilautos" data-position="center center" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>Alquilautos</h2>
-									<p>A car rental marketplace connecting vehicle owners with users seeking temporary mobility. The system architecture is based on six microservices (Buyer, Seller, Shipping, Payments, Feedback, and Analytics), each managing a specific domain of the rental lifecycle.</p>
-									<p>The project is built with Next.js, leveraging Clerk for authentication, Neon for database management, and Vercel for deployment.</p>
+									<p class="stack">Next.js, TypeScript, Prisma, PostgreSQL, Clerk, Vercel</p>
+									<p>Ecosystem of 5 independent apps (similar to microservices) plus an analytics dashboard, built in a team of 5. Each app owns a specific domain of the rental lifecycle: buyer, seller, shipping, payments and feedback.</p>
+									<p>I developed the Feedback app with AI integration (review moderation, summaries, CRUD and REST API) and contributed to the analytics dashboard: charts, Excel and PDF export, and role-based access.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/IAW-2026/proyecto-c-feedback-alquilautos" target="_blank" class="button">GitHub</a></li>
 									</ul>
@@ -96,23 +90,34 @@
 							</div>
 						</section>
 						<section>
-							<a href="https://github.com/Turp2703/rayTurAsteroids" target="_blank" class="image"><img src="images/proj1.png" alt="" data-position="center center" /></a>
+							<a href="https://github.com/Turp2703/GMTK2026-Tur" target="_blank" class="image"><img src="images/proj10.jpg" alt="NOT-OBSOLETE" data-position="center center" /></a>
 							<div class="content">
 								<div class="inner">
-									<h2>Cosmic Pursuit</h2>
-									<p>My first ever game jam submission, a simple space shooter game made for the "Raylib Slo Jam" using C++ and raylib.</p>
+									<h2>NOT-OBSOLETE</h2>
+									<p class="stack">C++, raylib, CMake, Emscripten (WASM)</p>
+									<p>Puzzle and escape game made for the GMTK Game Jam 2026, solo-developed in 5 days: 11 puzzle types, procedurally generated levels and enemy AI.</p>
 									<ul class="actions">
-										<li><a href="https://github.com/Turp2703/rayTurAsteroids" target="_blank" class="button">GitHub</a></li>
-										<li><a href="https://turp2703.itch.io/cosmic-pursuit" target="_blank" class="button">itch.io</a></li>
+										<li><a href="https://github.com/Turp2703/GMTK2026-Tur" target="_blank" class="button">GitHub</a></li>
 									</ul>
 								</div>
 							</div>
 						</section>
-                        <section>
-							<a href="https://github.com/Turp2703/metallic" target="_blank" class="image"><img src="images/proj7.png" alt="" data-position="center center" /></a>
+						<section>
+							<div class="image"><img src="images/proj9.png" alt="M2 Blocks" data-position="center center" /></div>
+							<div class="content">
+								<div class="inner">
+									<h2>M2 Blocks</h2>
+									<p class="stack">Prolog, TypeScript, React</p>
+									<p>Game engine written in Prolog (BFS-based combinations and cascading falls) exposed to the UI through Pengines, with a React interface featuring combo animations and boosters. Built in a team of 2 and graded 100/100.</p>
+								</div>
+							</div>
+						</section>
+						<section>
+							<a href="https://github.com/Turp2703/metallic" target="_blank" class="image"><img src="images/proj7.png" alt="Metallic" data-position="center center" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>Metallic</h2>
+									<p class="stack">C++, raylib</p>
 									<p>Another game jam submission, a short metal transmutation based platformer made for the "Pirate Software - Game Jam 15" using C++ and raylib.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/metallic" target="_blank" class="button">GitHub</a></li>
@@ -122,10 +127,25 @@
 							</div>
 						</section>
 						<section>
-							<a href="https://github.com/Turp2703/tinyraytracer" target="_blank" class="image"><img src="images/proj2.gif" alt="" data-position="top center" /></a>
+							<a href="https://github.com/Turp2703/rayTurAsteroids" target="_blank" class="image"><img src="images/proj1.png" alt="Cosmic Pursuit" data-position="center center" /></a>
+							<div class="content">
+								<div class="inner">
+									<h2>Cosmic Pursuit</h2>
+									<p class="stack">C++, raylib</p>
+									<p>My first ever game jam submission, a simple space shooter game made for the "Raylib Slo Jam" using C++ and raylib.</p>
+									<ul class="actions">
+										<li><a href="https://github.com/Turp2703/rayTurAsteroids" target="_blank" class="button">GitHub</a></li>
+										<li><a href="https://turp2703.itch.io/cosmic-pursuit" target="_blank" class="button">itch.io</a></li>
+									</ul>
+								</div>
+							</div>
+						</section>
+						<section>
+							<a href="https://github.com/Turp2703/tinyraytracer" target="_blank" class="image"><img src="images/proj2.gif" alt="tinyraytracer" data-position="top center" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>tinyraytracer</h2>
+									<p class="stack">C++, raylib</p>
 									<p>Simple C++ raylib implementation of SSLOY's tinyraytracer.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/tinyraytracer" target="_blank" class="button">GitHub</a></li>
@@ -134,10 +154,11 @@
 							</div>
 						</section>
 						<section>
-							<a href="https://github.com/Turp2703/tinyraycaster" target="_blank" class="image"><img src="images/proj3.png" alt="" data-position="25% 25%" /></a>
+							<a href="https://github.com/Turp2703/tinyraycaster" target="_blank" class="image"><img src="images/proj3.png" alt="tinyraycaster" data-position="25% 25%" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>tinyraycaster</h2>
+									<p class="stack">C++, raylib</p>
 									<p>Simple C++ raylib implementation of SSLOY's tinyraycaster.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/tinyraycaster" target="_blank" class="button">GitHub</a></li>
@@ -145,12 +166,13 @@
 								</div>
 							</div>
 						</section>
-                        <section>
-							<a href="https://github.com/Turp2703/ruedaInmobiliaria" target="_blank" class="image"><img src="images/proj4.png" alt="" data-position="center center" /></a>
+						<section>
+							<a href="https://github.com/Turp2703/ruedaInmobiliaria" target="_blank" class="image"><img src="images/proj4.png" alt="Real Estate Management System" data-position="center center" /></a>
 							<div class="content">
 								<div class="inner">
-									<h2>Real State Management System</h2>
-									<p>Small management system with WinForms and MySQL connection for a final school project.</p>
+									<h2>Real Estate Management System</h2>
+									<p class="stack">C#, Windows Forms, MySQL</p>
+									<p>High school final project: desktop management system with MySQL, plus user and programmer manuals.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/ruedaInmobiliaria" target="_blank" class="button">GitHub</a></li>
 									</ul>
@@ -158,11 +180,12 @@
 							</div>
 						</section>
 						<section>
-							<a href="https://github.com/Turp2703/portfolio-FrontEnd" target="_blank" class="image"><img src="images/proj5.png" alt="" data-position="top center" /></a>
+							<a href="https://github.com/Turp2703/portfolio-FrontEnd" target="_blank" class="image"><img src="images/proj5.png" alt="Personal Web Portfolio" data-position="top center" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>Personal Web Portfolio (#YoProgramo)</h2>
-									<p>Dynamic web portfolio made in Angular, SpringBoot and MySQL as the final project of #YoProgramo. (free backend might take a minute to load)</p>
+									<p class="stack">Angular, Spring Boot, MySQL, Firebase</p>
+									<p>Final project of Argentina Programa: SPA with JWT authentication and full CRUD for 4 entities. (free backend might take a minute to load)</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/portfolio-FrontEnd" target="_blank" class="button">GitHub FrontEnd</a></li>
 										<li><a href="https://github.com/Turp2703/portfolio-BackEnd" target="_blank" class="button">GitHub BackEnd</a></li>
@@ -172,10 +195,11 @@
 							</div>
 						</section>
 						<section>
-							<a href="https://github.com/Turp2703/pascalTyper" target="_blank" class="image"><img src="images/proj6.png" alt="" data-position="25% 25%" /></a>
+							<a href="https://github.com/Turp2703/pascalTyper" target="_blank" class="image"><img src="images/proj6.png" alt="Typer" data-position="25% 25%" /></a>
 							<div class="content">
 								<div class="inner">
 									<h2>Typer</h2>
+									<p class="stack">Pascal</p>
 									<p>Simple and small typing game made in Pascal for a school project.</p>
 									<ul class="actions">
 										<li><a href="https://github.com/Turp2703/pascalTyper" target="_blank" class="button">GitHub</a></li>
@@ -184,8 +208,47 @@
 							</div>
 						</section>
 					</section>
-                    
-                    <!-- Three -->
+
+					<!-- Skills -->
+					<section id="skills" class="wrapper style2-alt fade-up">
+						<div class="inner">
+							<h2>Technical Skills</h2>
+							<div class="features">
+								<section>
+									<span class="icon solid major fa-laptop-code"></span>
+									<h3>Programming</h3>
+									<p>C++, C#, Java, TypeScript, Prolog</p>
+								</section>
+								<section>
+									<span class="icon solid major fa-layer-group"></span>
+									<h3>Frameworks</h3>
+									<p>Next.js, React, Angular, Spring Boot, Tailwind CSS, Prisma, .NET (Windows Forms)</p>
+								</section>
+								<section>
+									<span class="icon solid major fa-database"></span>
+									<h3>Databases</h3>
+									<p>Relational databases (PostgreSQL, MySQL)</p>
+								</section>
+								<section>
+									<span class="icon solid major fa-tools"></span>
+									<h3>Tools &amp; Other</h3>
+									<p>Git, GitHub, Vercel, Clerk, Firebase, Raylib, Unreal Engine 5, CMake</p>
+								</section>
+								<section>
+									<span class="icon solid major fa-network-wired"></span>
+									<h3>Infrastructure</h3>
+									<p>Computer networking, hardware maintenance</p>
+								</section>
+								<section>
+									<span class="icon solid major fa-language"></span>
+									<h3>Languages</h3>
+									<p>Spanish (native), English (UNS Level IV-A exam; B2 equivalent)</p>
+								</section>
+							</div>
+						</div>
+					</section>
+
+					<!-- Three -->
 					<section id="three" class="wrapper style3 fade-up">
 						<div class="inner">
 							<h2>Education</h2>
@@ -193,29 +256,29 @@
 								<section>
 									<span class="icon solid major fa-graduation-cap"></span>
 									<h3>Universidad Nacional del Sur</h3>
-									<p>Information Systems Engineering.</br>2023 - Current</p>
+									<p>Information Systems Engineering.<br />70% completed, average grade 8.88/10<br />2023 - Current</p>
 								</section>
 								<section>
 									<span class="icon solid major fa-school"></span>
 									<h3>Escuela Secundaria Técnica N°2</h3>
-									<p>IT Technician.</br> 2016 - 2022 </p>
+									<p>Technical Diploma in Computer Science.<br />2016 - 2022</p>
 								</section>
 								<section>
 									<span class="icon solid major fa-code"></span>
 									<h3>Argentina Programa #YoProgramo</h3>
-									<p>FullStack Developer JR.</br> May 2023 </p>
+									<p>FullStack Developer JR Certification.<br />2022 - 2023 (May 2023)</p>
 								</section>
-                                <section>
+								<section>
 									<span class="icon solid major fa-code"></span>
 									<h3>Udemy Courses</h3>
-									<p>C++ | Unreal Engine 5</br> 2022 - Current </p>
+									<p>C++ | Unreal Engine 5<br />2022 - Current</p>
 								</section>
 							</div>
 						</div>
 					</section>
 
 				<!-- Four -->
-					<section id="Four" class="wrapper style1 fade-up">
+					<section id="four" class="wrapper style1 fade-up">
 						<div class="inner">
 							<h2>Get in touch</h2>
                             <div class="split style2">
